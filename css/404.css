@@ -1,0 +1,11 @@
+[hidden]{display:none!important}
+.services:has([aria-current]) #services-toggle,#categories [aria-current]{color:var(--accent)}
+@media(min-width:851px){
+ .services:has([aria-current])::after{content:"";position:absolute;inset:auto 0 3px;height:2px;background:var(--accent)}
+}
+
+.blad{min-height:62svh;padding-block:clamp(56px,12vh,150px)}
+.blad h1{font-size:clamp(36px,4.6vw,72px);line-height:1.08;letter-spacing:-.035em;font-weight:600;margin:0 0 18px}
+.blad p{color:var(--copy);font-size:18px;margin:0 0 30px}
+.blad .category{color:var(--accent);font-size:16px;margin-bottom:14px}
+.blad .actions{gap:28px;margin-top:34px;font-weight:600}

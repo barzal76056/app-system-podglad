@@ -1,0 +1,19 @@
+/* Ładowany tylko przy wyłączonym JavaScripcie. */
+.hero :is(.tools,.sequence){display:none!important}
+@media(max-width:850px){.hero{padding-bottom:24px}}
+.mapa-filtry,.mapa-podpis div{display:none!important}
+.showcase{grid-template-areas:"eyebrow eyebrow" "heading all" "cards cards"}
+.showcase>:is(.work-stage,.work-list,.work-touch,.work-summary){display:none}
+.showcase>noscript{grid-area:cards}
+.work-plain{display:grid;grid-template-columns:repeat(4,1fr);gap:32px clamp(18px,2vw,34px)}
+.work-plain a{display:block}
+.work-plain :is(img,strong,small,span){display:block}
+.work-plain img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin-bottom:16px}
+.work-plain strong{font-size:clamp(21px,1.6vw,28px);letter-spacing:-.03em;line-height:1.2;font-weight:600}
+.work-plain small{color:var(--accent);font-size:16px;margin:6px 0 8px}
+.work-plain span{color:var(--copy)}
+.work-plain a:hover strong{color:var(--accent)}
+@media(max-width:1120px){.work-plain{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:850px){.showcase{grid-template-areas:"eyebrow" "heading" "cards" "all"}}
+@media(max-width:480px){.work-plain{grid-template-columns:1fr}}
+.pp-paper .pp-mail{display:none}

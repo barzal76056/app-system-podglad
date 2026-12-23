@@ -1,0 +1,47 @@
+<svg version="1.1" id="Warstwa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 200 90" style="enable-background:new 0 0 200 90;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:url(#SVGID_1_);}
+	.st1{fill:url(#SVGID_2_);}
+	.st2{fill:#999999;}
+	.st3{fill:#333333;}
+</style>
+<g>
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="85.5348" y1="42.6444" x2="118.1032" y2="10.076">
+		<stop  offset="0" style="stop-color:#00ACD2"/>
+		<stop  offset="0.2493" style="stop-color:#00A8D0"/>
+		<stop  offset="0.5076" style="stop-color:#009BC9"/>
+		<stop  offset="0.769" style="stop-color:#0087BE"/>
+		<stop  offset="1" style="stop-color:#006EB1"/>
+	</linearGradient>
+	<path class="st0" d="M100,2.6C85.9,2.6,74.4,14,74.4,28.2h0v3.3c2.4-6.7,8.8-11.6,16.4-11.6c9.6,0,17.5,7.8,17.5,17.5
+		c0,7.6-4.8,14-11.6,16.4h3.6v0c14-0.2,25.3-11.6,25.3-25.6C125.6,14,114.1,2.6,100,2.6z"/>
+	<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="74.3956" y1="53.7866" x2="92.2769" y2="35.9052">
+		<stop  offset="0" style="stop-color:#FFEC00"/>
+		<stop  offset="0.1416" style="stop-color:#FBD500"/>
+		<stop  offset="0.3605" style="stop-color:#F7B800"/>
+		<stop  offset="0.5785" style="stop-color:#F4A400"/>
+		<stop  offset="0.793" style="stop-color:#F29700"/>
+		<stop  offset="1" style="stop-color:#F19300"/>
+	</linearGradient>
+	<path class="st1" d="M95.3,43.3c0-5.8-4.7-10.5-10.5-10.5c-5.8,0-10.5,4.7-10.5,10.5h0v10.5H85v0C90.7,53.7,95.3,49.1,95.3,43.3z"
+		/>
+	<g>
+		<path class="st2" d="M20.2,86.6V72.9l-5.6,13.7h-3L6.1,73v13.6H2.4V64.3h3.6l7,16.5l7.1-16.5h3.6v22.3H20.2z"/>
+		<path class="st2" d="M35.4,86.6V67.1h-6.1v-2.9h16v2.9h-6.3v19.5H35.4z"/>
+		<path class="st2" d="M68.5,86.6V72.9l-5.6,13.7h-3L54.4,73v13.6h-3.6V64.3h3.6l7,16.5l7.1-16.5h3.6L68.5,86.6z"/>
+		<path class="st3" d="M76.2,64.3l12.3,16.4V64.3h3.7v22.3h-3.7L76.2,70.1v16.5h-3.6L76.2,64.3z"/>
+		<path class="st3" d="M138.7,86.6l-3.7-14l-3.6,14h-4.5l-5.8-22.3h4l4.1,16.3l4.3-16.3h3.1l4.3,16.3l3.9-16.3h4.1l-5.7,22.3H138.7z
+			"/>
+		<path class="st3" d="M193.9,86.6V72.9l-5.6,13.7h-3L179.8,73v13.6h-3.6V64.3h3.6l7,16.5l7.1-16.5h3.6v22.3H193.9z"/>
+		<g>
+			<path class="st3" d="M115.6,67.6c2.2,2.2,3.3,4.8,3.3,7.9c0,3.1-1.1,5.7-3.3,7.9c-2.2,2.2-4.8,3.3-8,3.3c-3.1,0-5.8-1.1-8-3.3
+				c-2.2-2.2-3.3-4.8-3.3-7.9c0-3.1,1.1-5.7,3.3-7.9c2.2-2.2,4.8-3.3,8-3.3C110.8,64.3,113.5,65.4,115.6,67.6z M107.7,67.8
+				c-2.1,0-3.9,0.8-5.4,2.3c-1.5,1.5-2.3,3.3-2.3,5.5c0,2.1,0.8,4,2.3,5.5c1.5,1.5,3.3,2.3,5.4,2.3c2.1,0,3.9-0.7,5.4-2.3
+				c1.5-1.5,2.3-3.3,2.3-5.5c0-2.1-0.8-3.9-2.3-5.5C111.6,68.5,109.8,67.8,107.7,67.8z"/>
+		</g>
+		<path class="st3" d="M170.4,64.9h-3.6v14.2l0,0c0,2.7-2,4.8-4.7,4.8c-2.6,0-4.7-2.1-4.7-4.7l0,0V64.9h-3.6V79h0c0,0.1,0,0.1,0,0.2
+			v0.6l0,0c0.4,4.2,4,7.5,8.3,7.5c4.3,0,7.9-3.3,8.3-7.5l0,0V64.9z"/>
+	</g>
+</g>
+</svg>
